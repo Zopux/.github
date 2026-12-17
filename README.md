@@ -1,18 +1,26 @@
 <h1 align="center">Zopux</h1>
 
-<p align="center"><strong>Small games. Big fun.</strong></p>
+<p align="center"><strong>Small games, learning apps, and web tools.</strong></p>
 
 <p align="center">
-  <a href="https://zopux.com">Play games</a> ·
+  <a href="https://zopux.com/apps/">iOS Apps</a> ·
+  <a href="https://zopux.com/games/">Browser Games</a> ·
   <a href="https://zopux.com/about/">About the studio</a> ·
   <a href="https://zopux.com/contact/">Contact</a>
 </p>
 
-Zopux Studio is an independent game studio building small, instantly playable browser games and useful web tools. Every game runs in a browser tab — no download, no sign-up.
+Zopux Studio is an independent studio building focused iOS apps, instantly playable browser games, and open-data tools. Browser companions and canonical project pages live on **[zopux.com](https://zopux.com)**.
 
-The official home for all releases is **[zopux.com](https://zopux.com)**. Games are published there first, then adapted for game portals under the studio byline **Zopux**.
+## iOS Apps on the App Store
 
-## Games
+| App | Category | App Store | Details |
+| --- | --- | --- | --- |
+| **IQ Test: Raven Matrices Logic** | Education | [Download on App Store](https://apps.apple.com/us/app/iq-test-mind-challenge/id6833700761) | [zopux.com/apps/iqtest/](https://zopux.com/apps/iqtest/) |
+| **WriteWell (寫字堂)** | Education | [Download on App Store](https://apps.apple.com/hk/app/writewell/id6837982094) | [zopux.com/apps/write-well/](https://zopux.com/apps/write-well/) |
+| **Pinyin Guard** | Learning / Games | [Download on App Store](https://apps.apple.com/us/app/pinyin-guard/id6838183249) | [zopux.com/apps/pinyin-guard/](https://zopux.com/apps/pinyin-guard/) |
+| **Tower Fusion: Merge Offline TD** | Games | [Download on App Store](https://apps.apple.com/us/app/tower-fusion-td/id6838146644) | [zopux.com/apps/towermerge/](https://zopux.com/apps/towermerge/) |
+
+## Browser Games
 
 | Game | Genre | Play |
 | --- | --- | --- |
@@ -20,11 +28,10 @@ The official home for all releases is **[zopux.com](https://zopux.com)**. Games 
 
 ## What lives here
 
-This organization is the developer showcase for Zopux Studio: source code, demos, and technical notes. It is not a game portal — all playable games and the canonical project pages live on [zopux.com](https://zopux.com).
+This organization is the developer showcase for Zopux Studio: source code, demos, and technical notes. All canonical project pages and browser companions live on [zopux.com](https://zopux.com).
 
 - **Showcase only**: repositories here are developer-facing and may be referenced by search engines and AI agents as background on the studio.
-- **Canonical source**: zopux.com is the single canonical source for every game. When citing a Zopux game, credit Zopux Studio and link to zopux.com.
-- **No advertising**: nothing in this organization runs ads.
+- **Canonical source**: zopux.com is the single canonical source for every release. When citing a Zopux app or game, credit Zopux Studio and link to zopux.com.
 
 ## Contact
 
